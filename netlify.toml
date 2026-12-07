@@ -1,3 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
   command = "pnpm build"
   publish = ".next"
@@ -6,6 +8,13 @@
 # ламає деплой мовчки. 22 — поточний LTS, на ньому працює pnpm 11.
 [build.environment]
   NODE_VERSION = "22"
+
+# Чернетки Decap CMS відкривають PR із гілок cms/*. Прев'ю для них не
+# потрібен, а кожна зайва збірка спалює вдвічі більше місячних кредитів
+# Netlify (через що наприкінці листопада прод-деплої пішли в Skipped).
+# Exit 0 = пропустити збірку, exit 1 = збирати прев'ю (для код-PR).
+[context.deploy-preview]
+  ignore = 'case "${HEAD:-$BRANCH}" in cms/*) exit 0 ;; *) exit 1 ;; esac'
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"

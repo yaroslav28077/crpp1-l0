@@ -25,7 +25,10 @@ collections:
     description: Публікації Центру. Найновіші показуються на головній сторінці.
     folder: content/news
     create: true
-    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    # Обрізаємо slug до 70 символів (~140 байт + префікс дати й cms/news/):
+    # кирилиця важить 2 байти/літеру, і довгий заголовок перевищує ліміт 255 байт
+    # на ім'я гілки GitHub / файлу Linux (API_ERROR: Reference update failed).
+    slug: '{{year}}-{{month}}-{{day}}-{{slug | truncate(70)}}'
     # Тільки масив: об'єктна форма з default-сортуванням, яку показує
     # документація Decap, у версії 3.15 валідацію не проходить —
     # «'collections[0].sortable_fields' must be array», і адмінка не відкриється.
