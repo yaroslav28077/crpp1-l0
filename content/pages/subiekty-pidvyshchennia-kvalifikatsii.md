@@ -168,6 +168,9 @@ blocks:
             url: https://drive.google.com/file/d/1FyhLazC22JJZ4ekGLN5KKmPE23HtlV40/view?usp=sharing
           - label: листопад
             url: https://drive.google.com/file/d/1Uo5bYf-jVJsoES2w5vu2MEqlzaZrZBSd/view?usp=sharing
+      - label: Наказ "Про  направлення на курси підвищення кваліфікації шкільних
+          бібліотекарів закладів освіти Лубенської ТГ у 2027р."
+        url: https://drive.google.com/file/d/1K7e9I7eKXzZtwhS1LbxHgC2kF0sUTg9J/view?usp=sharing
       - label: Про підсумки підвищення кваліфікації педагогічних працівників закладів
           освіти Лубенської територіальної громади у 2025 році
         url: https://drive.google.com/file/d/1gNRzrTn2pOmftKviZBR-3sxIOctxkVim/view?usp=sharing
@@ -206,9 +209,6 @@ blocks:
           педпрацівників ЗЗСО
       - label: Наказ "Про підсумки підвищення кваліфікації педагогічних працівників
           закладів освіти міста Лубен у 2020 році"
-      - label: Наказ "Про  направлення на курси підвищення кваліфікації шкільних
-          бібліотекарів закладів освіти Лубенської ТГ у 2027р."
-        url: https://drive.google.com/file/d/1K7e9I7eKXzZtwhS1LbxHgC2kF0sUTg9J/view?usp=sharing
   - type: documents
     title: Програми
     view: collapsed
